@@ -14,13 +14,7 @@ This is a solution to the [Project: Restaurant Page Solution from The ODIN Proje
 - [Author](#author)
 
 ## Overview
-A browser-based Tic-Tac-Toe game with:
-- Dynamic player names
-- Scoreboard
-- Win/tie detection
-- Winning cell highlight
-- Reset functionality
-- Mobile responsive design
+Using Javascript to generate the entire contents of a website using NPM and Webpack.
 
 ### Screenshot
 
